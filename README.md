@@ -1,0 +1,2 @@
+# ElectraOptima-AI-Powered-Energy-Analytics-Forecasting-Dashboard
+ElectraOptima is an interactive, Python-based web dashboard built using Dash and Plotly designed to help consumers monitor, analyze, and optimize household electricity consumption. It processes time-series power data to deliver granular appliance-level breakdowns, automated equipment anomaly detection, and machine learning-driven bill forecasting. 
